@@ -58,7 +58,7 @@ Les présentes CGU sont soumises au droit français. Tout litige relève de la c
 
 Pour toute question relative à ces CGU :
 
-**Email :** [à compléter]
+mariusmoviess@gmail.com
 
 ---
 
