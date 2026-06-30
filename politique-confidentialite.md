@@ -71,7 +71,7 @@ Cette politique peut être mise à jour. En cas de changement important, nous t'
 
 Pour toute question concernant cette politique de confidentialité ou tes données personnelles :
 
-**Email :** [à compléter]
+**Email :** mariusmoviess@gmail.com
 
 ---
 
